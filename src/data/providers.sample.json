@@ -1,0 +1,322 @@
+[
+  {
+    "providerBusinessName": "Hamilton Family Dental",
+    "addressLine1": "1 King St W",
+    "city": "Hamilton",
+    "province": "ON",
+    "postalCode": "L8P 1A4",
+    "phoneNo": "905-555-0101",
+    "lat": 43.2557,
+    "lng": -79.8711
+  },
+  {
+    "providerBusinessName": "Westdale Smiles Dentistry",
+    "addressLine1": "1040 Main St W",
+    "city": "Hamilton",
+    "province": "ON",
+    "postalCode": "L8S 1B3",
+    "phoneNo": "905-555-0102",
+    "lat": 43.2612,
+    "lng": -79.9040
+  },
+  {
+    "providerBusinessName": "McMaster Dental Group",
+    "addressLine1": "1600 Main St W",
+    "city": "Hamilton",
+    "province": "ON",
+    "postalCode": "L8S 4L8",
+    "phoneNo": "905-555-0103",
+    "lat": 43.2609,
+    "lng": -79.9192
+  },
+  {
+    "providerBusinessName": "Stoney Creek Dental Centre",
+    "addressLine1": "400 Hwy 8",
+    "city": "Stoney Creek",
+    "province": "ON",
+    "postalCode": "L8G 1L2",
+    "phoneNo": "905-555-0104",
+    "lat": 43.2181,
+    "lng": -79.7633
+  },
+  {
+    "providerBusinessName": "Eastgate Dental Office",
+    "addressLine1": "75 Centennial Pkwy N",
+    "city": "Stoney Creek",
+    "province": "ON",
+    "postalCode": "L8E 1H6",
+    "phoneNo": "905-555-0105",
+    "lat": 43.2272,
+    "lng": -79.7761
+  },
+  {
+    "providerBusinessName": "Dundas Family Dentistry",
+    "addressLine1": "60 King St W",
+    "city": "Dundas",
+    "province": "ON",
+    "postalCode": "L9H 1T5",
+    "phoneNo": "905-555-0106",
+    "lat": 43.2667,
+    "lng": -79.9544
+  },
+  {
+    "providerBusinessName": "Ancaster Dental Care",
+    "addressLine1": "300 Wilson St E",
+    "city": "Ancaster",
+    "province": "ON",
+    "postalCode": "L9G 2B9",
+    "phoneNo": "905-555-0107",
+    "lat": 43.2246,
+    "lng": -79.9892
+  },
+  {
+    "providerBusinessName": "Burlington Dental Associates",
+    "addressLine1": "3455 Harvester Rd",
+    "city": "Burlington",
+    "province": "ON",
+    "postalCode": "L7N 3P2",
+    "phoneNo": "905-555-0108",
+    "lat": 43.3558,
+    "lng": -79.7930
+  },
+  {
+    "providerBusinessName": "Oakville Smile Centre",
+    "addressLine1": "240 Lakeshore Rd E",
+    "city": "Oakville",
+    "province": "ON",
+    "postalCode": "L6J 1H8",
+    "phoneNo": "905-555-0109",
+    "lat": 43.4480,
+    "lng": -79.6687
+  },
+  {
+    "providerBusinessName": "Toronto Midtown Dental",
+    "addressLine1": "790 Bay St",
+    "city": "Toronto",
+    "province": "ON",
+    "postalCode": "M5G 1N8",
+    "phoneNo": "416-555-0201",
+    "lat": 43.6614,
+    "lng": -79.3863
+  },
+  {
+    "providerBusinessName": "Bloor West Dental Clinic",
+    "addressLine1": "2378 Bloor St W",
+    "city": "Toronto",
+    "province": "ON",
+    "postalCode": "M6S 1P3",
+    "phoneNo": "416-555-0202",
+    "lat": 43.6504,
+    "lng": -79.4758
+  },
+  {
+    "providerBusinessName": "Scarborough Dental Group",
+    "addressLine1": "3030 Lawrence Ave E",
+    "city": "Toronto",
+    "province": "ON",
+    "postalCode": "M1P 2T7",
+    "phoneNo": "416-555-0203",
+    "lat": 43.7535,
+    "lng": -79.2623
+  },
+  {
+    "providerBusinessName": "Brampton Dental Studio",
+    "addressLine1": "200 County Court Blvd",
+    "city": "Brampton",
+    "province": "ON",
+    "postalCode": "L6W 4V1",
+    "phoneNo": "905-555-0301",
+    "lat": 43.7315,
+    "lng": -79.7624
+  },
+  {
+    "providerBusinessName": "Mississauga Square One Dental",
+    "addressLine1": "100 City Centre Dr",
+    "city": "Mississauga",
+    "province": "ON",
+    "postalCode": "L5B 2C9",
+    "phoneNo": "905-555-0302",
+    "lat": 43.5933,
+    "lng": -79.6441
+  },
+  {
+    "providerBusinessName": "Kitchener Dental Health",
+    "addressLine1": "305 King St W",
+    "city": "Kitchener",
+    "province": "ON",
+    "postalCode": "N2G 1B9",
+    "phoneNo": "519-555-0401",
+    "lat": 43.4516,
+    "lng": -80.4925
+  },
+  {
+    "providerBusinessName": "Waterloo Uptown Dental",
+    "addressLine1": "20 Erb St W",
+    "city": "Waterloo",
+    "province": "ON",
+    "postalCode": "N2L 1S8",
+    "phoneNo": "519-555-0402",
+    "lat": 43.4643,
+    "lng": -80.5204
+  },
+  {
+    "providerBusinessName": "London Hyde Park Dental",
+    "addressLine1": "1225 Wonderland Rd N",
+    "city": "London",
+    "province": "ON",
+    "postalCode": "N6G 2V9",
+    "phoneNo": "519-555-0501",
+    "lat": 43.0113,
+    "lng": -81.2874
+  },
+  {
+    "providerBusinessName": "Ottawa Bank St Dental",
+    "addressLine1": "1309 Bank St",
+    "city": "Ottawa",
+    "province": "ON",
+    "postalCode": "K1H 8A6",
+    "phoneNo": "613-555-0601",
+    "lat": 45.3876,
+    "lng": -75.6712
+  },
+  {
+    "providerBusinessName": "Grimsby Dental Office",
+    "addressLine1": "118 Main St E",
+    "city": "Grimsby",
+    "province": "ON",
+    "postalCode": "L3M 1P1",
+    "phoneNo": "905-555-0110",
+    "lat": 43.1935,
+    "lng": -79.5631
+  },
+  {
+    "providerBusinessName": "Hamilton Mountain Dental",
+    "addressLine1": "620 Upper James St",
+    "city": "Hamilton",
+    "province": "ON",
+    "postalCode": "L9C 2Z1",
+    "phoneNo": "905-555-0111",
+    "lat": 43.2367,
+    "lng": -79.8889
+  },
+  {
+    "providerBusinessName": "Hamilton Centre Dental Clinic",
+    "addressLine1": "100 Main St E",
+    "city": "Hamilton",
+    "province": "ON",
+    "postalCode": "L8N 3W4",
+    "phoneNo": "905-555-0112",
+    "lat": 43.2555,
+    "lng": -79.8639
+  },
+  {
+    "providerBusinessName": "Mohawk Dental Associates",
+    "addressLine1": "835 Upper Wentworth St",
+    "city": "Hamilton",
+    "province": "ON",
+    "postalCode": "L9A 4W5",
+    "phoneNo": "905-555-0113",
+    "lat": 43.2328,
+    "lng": -79.8700
+  },
+  {
+    "providerBusinessName": "St. Catharines Dental Group",
+    "addressLine1": "180 St Paul St",
+    "city": "St. Catharines",
+    "province": "ON",
+    "postalCode": "L2R 3M3",
+    "phoneNo": "905-555-0701",
+    "lat": 43.1594,
+    "lng": -79.2469
+  },
+  {
+    "providerBusinessName": "Niagara Falls Dental Office",
+    "addressLine1": "4527 Queen St",
+    "city": "Niagara Falls",
+    "province": "ON",
+    "postalCode": "L2E 2L2",
+    "phoneNo": "905-555-0702",
+    "lat": 43.0962,
+    "lng": -79.0849
+  },
+  {
+    "providerBusinessName": "Barrie Dental Centre",
+    "addressLine1": "55 Dunlop St E",
+    "city": "Barrie",
+    "province": "ON",
+    "postalCode": "L4M 1A2",
+    "phoneNo": "705-555-0801",
+    "lat": 44.3894,
+    "lng": -79.6903
+  },
+  {
+    "providerBusinessName": "Guelph Downtown Dental",
+    "addressLine1": "176 Wyndham St N",
+    "city": "Guelph",
+    "province": "ON",
+    "postalCode": "N1H 4E9",
+    "phoneNo": "519-555-0901",
+    "lat": 43.5502,
+    "lng": -80.2509
+  },
+  {
+    "providerBusinessName": "Calgary South Dental",
+    "addressLine1": "7004 Macleod Trail SW",
+    "city": "Calgary",
+    "province": "AB",
+    "postalCode": "T2H 0L3",
+    "phoneNo": "403-555-1001",
+    "lat": 50.9976,
+    "lng": -114.0717
+  },
+  {
+    "providerBusinessName": "Edmonton Whyte Ave Dental",
+    "addressLine1": "10327 82 Ave NW",
+    "city": "Edmonton",
+    "province": "AB",
+    "postalCode": "T6E 1Z9",
+    "phoneNo": "780-555-1101",
+    "lat": 53.5183,
+    "lng": -113.4971
+  },
+  {
+    "providerBusinessName": "Vancouver Broadway Dental",
+    "addressLine1": "601 W Broadway",
+    "city": "Vancouver",
+    "province": "BC",
+    "postalCode": "V5Z 4C2",
+    "phoneNo": "604-555-1201",
+    "lat": 49.2634,
+    "lng": -123.1198
+  },
+  {
+    "providerBusinessName": "Winnipeg Dental Clinic",
+    "addressLine1": "290 Vaughan St",
+    "city": "Winnipeg",
+    "province": "MB",
+    "postalCode": "R3B 2N8",
+    "phoneNo": "204-555-1301",
+    "lat": 49.8942,
+    "lng": -97.1467
+  },
+  {
+    "providerBusinessName": "Halifax Dental Associates",
+    "addressLine1": "1741 Lower Water St",
+    "city": "Halifax",
+    "province": "NS",
+    "postalCode": "B3J 0J2",
+    "phoneNo": "902-555-1401",
+    "lat": 44.6460,
+    "lng": -63.5710
+  },
+  {
+    "providerBusinessName": "Provider With No Coordinates",
+    "addressLine1": "123 Unknown Ave",
+    "city": "Hamilton",
+    "province": "ON",
+    "postalCode": "L8P 0A0",
+    "phoneNo": "905-555-0000",
+    "lat": null,
+    "lng": null
+  }
+]
